@@ -19,7 +19,9 @@ http://localhost:8080/aB12cD
 - PHP 8.3
 - Laravel 13
 - Breeze(Регистрация, вход, выход, профиль и т.д)
-- PostgreSQL 17
+- phpUnit(Тесты)
+- PostgreSQL 16
+- Adminer(Веб морда для работы с БД)
 - Blade
 - Tailwind CSS
 - Docker Compose
@@ -32,6 +34,7 @@ http://localhost:8080/aB12cD
 ```bash
 Переименовать .env.example в .env
 Запуск -> docker compose up --build -d
+Тесты -> docker exec -it laravel-shortener-main-php-1 php artisan test --testsuite=Unit
 Остановить -> docker compose down -v (Флаг -v отвечает за удаление томов)
 ```
 
