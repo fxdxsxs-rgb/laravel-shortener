@@ -1,0 +1,14 @@
+.git
+.idea
+.env
+.env.*
+src/.env
+src/.env.*
+src/.idea
+src/vendor
+src/node_modules
+src/public/build
+src/storage/logs/*
+src/storage/framework/cache/*
+src/storage/framework/sessions/*
+src/storage/framework/views/*
